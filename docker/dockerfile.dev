@@ -1,0 +1,20 @@
+# Base Image
+FROM node:20.17.0
+
+# Working Directory
+WORKDIR /app
+
+# Copy Package.json
+COPY package*.json ./
+
+# Install Dependencies
+RUN npm install
+
+# Copy Code
+COPY . .
+
+# Expose Port
+EXPOSE 4090
+
+# Start Application
+CMD ["npm", "run", "dev", "--", "--host", "0.0.0.0", "--port", "4090"]

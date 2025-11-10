@@ -1,0 +1,22 @@
+[
+  { "city": "Dubai", "code": "DXB", "discount": 18 },
+  { "city": "New York", "code": "NYC", "discount": 20 },
+  { "city": "London", "code": "LON", "discount": 15 },
+  { "city": "Paris", "code": "PAR", "discount": 17 },
+  { "city": "Tokyo", "code": "TOK", "discount": 22 },
+  { "city": "Singapore", "code": "SIN", "discount": 16 },
+  { "city": "Sydney", "code": "SYD", "discount": 19 },
+  { "city": "Los Angeles", "code": "LAX", "discount": 14 },
+  { "city": "Bangkok", "code": "BKK", "discount": 12 },
+  { "city": "Hong Kong", "code": "HKG", "discount": 20 },
+  { "city": "Amsterdam", "code": "AMS", "discount": 13 },
+  { "city": "Toronto", "code": "TOR", "discount": 15 },
+  { "city": "Frankfurt", "code": "FRA", "discount": 11 },
+  { "city": "Seoul", "code": "SEL", "discount": 18 },
+  { "city": "Barcelona", "code": "BCN", "discount": 16 },
+  { "city": "Istanbul", "code": "IST", "discount": 14 },
+  { "city": "Cape Town", "code": "CPT", "discount": 19 },
+  { "city": "Mumbai", "code": "MUM", "discount": 10 },
+  { "city": "Delhi", "code": "DEL", "discount": 12 },
+  { "city": "Shanghai", "code": "SHA", "discount": 17 }
+]

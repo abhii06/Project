@@ -1,0 +1,49 @@
+{
+  "name": "bikanervala",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "lint": "eslint .",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@emotion/react": "^11.14.0",
+    "@emotion/styled": "^11.14.1",
+    "@mui/icons-material": "^7.3.4",
+    "@mui/material": "^7.3.4",
+    "@mui/x-data-grid": "^8.16.0",
+    "@react-three/drei": "^10.7.6",
+    "@react-three/fiber": "^9.4.0",
+    "@reduxjs/toolkit": "^2.9.2",
+    "axios": "^1.13.1",
+    "date-fns": "^4.1.0",
+    "framer-motion": "^12.23.24",
+    "lottie-react": "^2.4.1",
+    "react": "^19.1.1",
+    "react-barcode": "^1.6.1",
+    "react-dom": "^19.1.1",
+    "react-i18next": "^16.2.0",
+    "react-qr-code": "^2.0.18",
+    "react-redux": "^9.2.0",
+    "react-router-dom": "^7.9.4",
+    "react-speech-recognition": "^4.0.1",
+    "redux-persist": "^6.0.0",
+    "regenerator-runtime": "^0.14.1",
+    "socket.io-client": "^4.8.1",
+    "three": "^0.180.0"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.36.0",
+    "@types/react": "^19.1.16",
+    "@types/react-dom": "^19.1.9",
+    "@vitejs/plugin-react": "^5.0.4",
+    "eslint": "^9.36.0",
+    "eslint-plugin-react-hooks": "^5.2.0",
+    "eslint-plugin-react-refresh": "^0.4.22",
+    "globals": "^16.4.0",
+    "vite": "^7.1.7"
+  }
+}

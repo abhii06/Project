@@ -1,0 +1,501 @@
+[
+  {
+    "id": 0,
+    "title": "Power Plant",
+    "info_required": "Info required",
+    "type": "setup",
+    "component": [
+      {
+        "id": 10,
+        "type": "subSetup",
+        "title": "Turbine",
+        "info": "A physical setup imitates the plant's turbine, which is controlled through PLC Siemens S7 1200.",
+        "component": [
+          {
+            "id": 101,
+            "type": "simulation",
+            "title": "Simulation One",
+            "info": "A physical setup imitates the plant's turbine, which is controlled through PLC Siemens S7 1200.",
+            "videoDir": "folder_1",
+            "videoId": 3
+          },
+          {
+            "id": 102,
+            "type": "simulation",
+            "title": "Simulation Two",
+            "info": "A physical setup imitates the plant's turbine, which is controlled through PLC Siemens S7 1200.",
+            "videoDir": "folder_1",
+            "videoId": 1
+          }
+        ],
+        "videoDir": "folder_1",
+        "videoId": 2
+      },
+      {
+        "id": 20,
+        "type": "subSetup",
+        "title": "Substation grid",
+        "component": [
+          {
+            "type": "simulation",
+            "title": "Simulation Three",
+            "info": "A physical setup imitates the plant's turbine, which is controlled through PLC Siemens S7 1200.",
+            "videoDir": "folder_1",
+            "videoId": 2
+          }
+        ],
+        "info": "The lab features a mock-up of a power substation responsible for distributing electricity. It is also controlled by PLC Siemens S7 1200.",
+        "videoDir": "folder_1",
+        "videoId": 3
+      }
+    ],
+    "videoDir": "folder_1",
+    "videoId": 1
+  },
+  {
+    "id": 1,
+    "title": "2 - Electricity and Utilities",
+    "info_required": "Info required",
+    "type": "setup",
+    "component": [
+      {
+        "id": 11,
+        "type": "subSetup",
+        "title": "Electricity meter",
+        "info": "This setup simulates a villa with a display that shows electricity usage and account balance. The villa lights indicate consumption and can only be operated if there\u2019s sufficient balance, representing a prepaid electricity model.",
+        "videoDir": "folder_1",
+        "videoId": 13
+      },
+      {
+        "id": 12,
+        "type": "subSetup",
+        "title": "Water Meter",
+        "info": "A postpaid model simulating water consumption through a small pipe with a flow meter. The villa display shows real-time usage and account status; if the bill is unpaid, the service status appears as deactivated.",
+        "videoDir": "folder_1",
+        "videoId": 14
+      }
+    ],
+    "videoDir": "folder_1",
+    "videoId": 4
+  },
+  {
+    "id": 2,
+    "title": "3 - Metro",
+    "info_required": "Info required",
+    "type": "setup",
+    "component": [
+      {
+        "id": 21,
+        "type": "subSetup",
+        "title": "Metro train",
+        "info": "This setup uses a Z21 controller to operate a model metro train, with speed and direction managed via the Z21 mobile app, simulating real-time metro operations.",
+        "videoDir": "folder_2",
+        "videoId": 23
+      },
+      {
+        "id": 22,
+        "type": "subSetup",
+        "title": "Track switching",
+        "info": "This module simulates track switching for metro systems, controlled by a Delta PLC to manage track changes and route adjustments efficiently.",
+        "videoDir": "folder_2",
+        "videoId": 24
+      }
+    ],
+    "videoDir": "folder_2",
+    "videoId": 5
+  },
+  {
+    "id": 3,
+    "title": "4 - SOCC",
+    "info_required": "Info required",
+    "type": "setup",
+    "component": [
+      {
+        "id": 31,
+        "type": "subSetup",
+        "title": "PIDS",
+        "info": "A laser-based intrusion detection setup covering three sides of the airside, where laser sensors trigger buzzers to alert for unauthorized access, simulating real-time perimeter security.",
+        "videoDir": "folder_3",
+        "videoId": 33
+      },
+      {
+        "id": 32,
+        "type": "subSetup",
+        "title": "CCTV",
+        "info": "CCTV cameras monitor the airside borders, with footage recorded and managed through a Network Video Recorder (NVR) for real-time and archival surveillance.",
+        "videoDir": "folder_3",
+        "videoId": 34
+      }
+    ],
+    "videoDir": "folder_3",
+    "videoId": 6
+  },
+  {
+    "id": 4,
+    "title": "5 - AOCC",
+    "info_required": "Info required",
+    "type": "setup",
+    "component": [
+      {
+        "id": 41,
+        "type": "subSetup",
+        "title": "Access Control",
+        "info": "This setup simulates access management, where a mini PC and controller operate a DC motor-controlled door for AOCC access, while an electromagnetic lock secures the IT department, emulating high-security protocols.",
+        "videoDir": "folder_4",
+        "videoId": 43
+      },
+      {
+        "id": 42,
+        "type": "subSetup",
+        "title": "Ground Control Operations",
+        "info": "Attack not configured",
+        "videoDir": "folder_4",
+        "videoId": 44
+      },
+      {
+        "id": 43,
+        "type": "subSetup",
+        "title": "HVAC",
+        "info": "The HVAC setup uses a Siemens PLC to control ventilation and coolant systems in the AOCC building and air conditioning for the airport, providing a realistic simulation of environmental management.",
+        "videoDir": "folder_4",
+        "videoId": 45
+      }
+    ],
+    "videoDir": "folder_4",
+    "videoId": 7
+  },
+  {
+    "id": 5,
+    "title": "6 - Airside",
+    "info_required": "Info required",
+    "type": "setup",
+    "component": [
+      {
+        "id": 51,
+        "type": "subSetup",
+        "title": "RADAR",
+        "info": "This model mimics RADAR operation with a stepper motor and ultrasonic sensor, mounted on an ATC tower and controlled by a Raspberry Pi, simulating aircraft detection and tracking.",
+        "videoDir": "folder_5",
+        "videoId": 53
+      },
+      {
+        "id": 52,
+        "type": "subSetup",
+        "title": "Airfield ground lighting (AGL)",
+        "info": "A comprehensive lighting system for the airside, featuring runway, taxiway, approach, stop bar, and threshold lights, simulating real-world airfield illumination for safe aircraft operations.",
+        "videoDir": "folder_5",
+        "videoId": 54
+      },
+      {
+        "id": 53,
+        "type": "subSetup",
+        "title": "Aerobridge",
+        "info": "This setup simulates an aerobridge on the airside, operated by a Siemens PLC to manage precise alignment and secure boarding for aircraft.",
+        "videoDir": "folder_5",
+        "videoId": 55
+      }
+    ],
+    "videoDir": "folder_5",
+    "videoId": 8
+  },
+  {
+    "id": 6,
+    "title": "7 - Billboard",
+    "info_required": "Info required",
+    "type": "setup",
+    "component": [
+      {
+        "id": 61,
+        "type": "subSetup",
+        "title": "Billboards",
+        "info": "Two billboard screens on the airport landside are managed by a Raspberry Pi, enabling dynamic content display and remote updates for passenger and visitor information.",
+        "videoDir": "folder_6",
+        "videoId": 63
+      }
+    ],
+    "videoDir": "folder_6",
+    "videoId": 9
+  },
+  {
+    "id": 7,
+    "title": "8 - Digiyatra",
+    "info_required": "Info required",
+    "type": "setup",
+    "component": [
+      {
+        "id": 71,
+        "type": "subSetup",
+        "title": "Digiyatra",
+        "info": "This custom mobile app mimics the DigiYatra system by generating a QR code for boarding pass scans, which opens entry gates at the airport, simulating secure and streamlined passenger access.",
+        "videoDir": "folder_7",
+        "videoId": 73
+      }
+    ],
+    "videoDir": "folder_7",
+    "videoId": 10
+  },
+  {
+    "id": 8,
+    "title": "9 - AODB",
+    "info_required": "Info required",
+    "type": "setup",
+    "component": [
+      {
+        "id": 81,
+        "type": "subSetup",
+        "title": "CUPPS(kiosk)",
+        "info": "This kiosk setup includes a touchscreen display controlled by a Raspberry Pi and a USB printer, enabling passengers to print boarding passes and baggage tags for efficient airport check-in.",
+        "videoDir": "folder_8",
+        "videoId": 83
+      },
+      {
+        "id": 82,
+        "type": "subSetup",
+        "title": "FIDS",
+        "info": "Four screens, two each for departures and arrivals, display real-time flight details. Data is fetched from a server via WebSocket, and each display is controlled by a Raspberry Pi for synchronized updates.",
+        "videoDir": "folder_8",
+        "videoId": 84
+      }
+    ],
+    "videoDir": "folder_8",
+    "videoId": 11
+  },
+  {
+    "id": 9,
+    "title": "10 - Airport Infra",
+    "info_required": "Info required",
+    "type": "setup",
+    "component": [
+      {
+        "id": 91,
+        "type": "subSetup",
+        "title": "Public announcement System (PA system)",
+        "info": "Multiple speakers installed on the airport landside broadcast announcements, with a microphone controlled by a Raspberry Pi for real-time information updates to passengers.",
+        "videoDir": "folder_9",
+        "videoId": 93
+      },
+      {
+        "id": 92,
+        "type": "subSetup",
+        "title": "Point of Sale",
+        "info": "Attack not configured",
+        "videoDir": "folder_9",
+        "videoId": 94
+      },
+      {
+        "id": 93,
+        "type": "subSetup",
+        "title": "Baggage Handling system",
+        "info": " A complex setup of motors, sensors, and Raspberry Pis simulates baggage handling on the airport airside, where luggage passes through security checks and is sorted by destination, ensuring efficient and secure processing.",
+        "videoDir": "folder_9",
+        "videoId": 95
+      },
+      {
+        "id": 94,
+        "type": "subSetup",
+        "title": "Pax check-in",
+        "info": " A metal detector controlled by a PLC is deployed on the departure side of the airport landside, simulating security checks during passenger check-in.",
+        "videoDir": "folder_9",
+        "videoId": 96
+      },
+      {
+        "id": 95,
+        "type": "subSetup",
+        "title": "passenger conveyance system (Doors, Travellator and Escalators)",
+        "info": "This system includes entry, exit, arrival, and departure doors, along with travelators and escalators on the airport landside model, all managed by a PLC to facilitate smooth passenger movement.",
+        "videoDir": "folder_9",
+        "videoId": 97
+      }
+    ],
+    "videoDir": "folder_9",
+    "videoId": 12
+  },
+  {
+    "id": 10,
+    "title": "11 - Hotel",
+    "info_required": "Info required",
+    "type": "setup",
+    "component": [
+      {
+        "id": 101,
+        "type": "subSetup",
+        "title": "Elevator",
+        "info": "An RGB LED strip controlled by a Raspberry Pi mimics an elevator on the utility side of the model, providing a visual representation of elevator movement within the hotel.",
+        "videoDir": "folder_10",
+        "videoId": 103
+      }
+    ],
+    "videoDir": "folder_10",
+    "videoId": 13
+  },
+  {
+    "id": 11,
+    "title": "12 - Oil and Gas",
+    "info_required": "Info required",
+    "type": "setup",
+    "component": [
+      {
+        "id": 111,
+        "type": "subSetup",
+        "title": "Oil and gas",
+        "info": "Located on the utility side, this setup simulates oil drills and a pressure management system, providing a realistic representation of operations within the oil and gas industry.",
+        "videoDir": "folder_11",
+        "videoId": 113
+      }
+    ],
+    "videoDir": "folder_11",
+    "videoId": 14
+  },
+  {
+    "id": 12,
+    "title": "13 - Hospital",
+    "info_required": "Info required",
+    "type": "setup",
+    "component": [
+      {
+        "id": 121,
+        "type": "subSetup",
+        "title": "Hospital",
+        "info": "Situated on the cityside of the model, a hospital setup features an OLED display showing patient details. OpenEMR runs as the patient management system, simulating real-world healthcare operations.",
+        "videoDir": "folder_12",
+        "videoId": 123
+      }
+    ],
+    "videoDir": "folder_12",
+    "videoId": 15
+  },
+  {
+    "id": 13,
+    "title": "14 - Fire station",
+    "info_required": "Info required",
+    "type": "setup",
+    "component": [
+      {
+        "id": 131,
+        "type": "subSetup",
+        "title": "Fire alarms",
+        "info": "Fire sensors with alarm buzzers are deployed across the model, triggering immediate alerts upon fire detection. If the fire persists, a signal is sent to the fire station, activating its alarms. The entire system operates on an ESP-NOW network for rapid response.",
+        "videoDir": "folder_13",
+        "videoId": 133
+      }
+    ],
+    "videoDir": "folder_13",
+    "videoId": 16
+  },
+  {
+    "id": 14,
+    "title": "15 - Sewage treatment",
+    "info_required": "Info required",
+    "type": "setup",
+    "component": [
+      {
+        "id": 141,
+        "type": "subSetup",
+        "title": "Sewage Treatment ",
+        "info": "This model simulates key water treatment processes, such as primary sedimentation and screening, all managed by a Siemens PLC to replicate real-world wastewater management operations.",
+        "videoDir": "folder_14",
+        "videoId": 143
+      }
+    ],
+    "videoDir": "folder_14",
+    "videoId": 17
+  },
+  {
+    "id": 15,
+    "title": "16 - Toll Plaze",
+    "info_required": "Info required",
+    "type": "setup",
+    "component": [
+      {
+        "id": 151,
+        "type": "subSetup",
+        "title": "Toll plaza",
+        "info": "An RFID-based toll gate system is implemented, where a model car with an RFID tag passes through. The tag is scanned, and if the car is registered in the database, the boom barrier opens, granting access.",
+        "videoDir": "folder_15",
+        "videoId": 153
+      }
+    ],
+    "videoDir": "folder_15",
+    "videoId": 18
+  },
+  {
+    "id": 16,
+    "title": "17 - Police Station",
+    "info_required": "Info required",
+    "type": "setup",
+    "component": [
+      {
+        "id": 161,
+        "type": "subSetup",
+        "title": "CCTV cameras",
+        "info": " Two USB cameras are installed on the police station building, connected to and managed by a Windows mini PC, enabling monitoring and surveillance for enhanced security in the area.",
+        "videoDir": "folder_16",
+        "videoId": 163
+      }
+    ],
+    "videoDir": "folder_16",
+    "videoId": 19
+  },
+  {
+    "id": 17,
+    "title": "18 - Office",
+    "info_required": "Info required",
+    "type": "setup",
+    "component": [
+      {
+        "id": 171,
+        "type": "subSetup",
+        "title": "Office",
+        "info": "Three OLED displays represent office workstations and are controlled by a Raspberry Pi Zero, while a separate OLED display for the conference room, connected via an ESP-8266, shows daily booking status, simulating real-world office operations.",
+        "videoDir": "folder_17",
+        "videoId": 173
+      }
+    ],
+    "videoDir": "folder_17",
+    "videoId": 20
+  },
+  {
+    "id": 18,
+    "title": "19 - Smart Parking",
+    "info_required": "Info required",
+    "type": "setup",
+    "component": [
+      {
+        "id": 181,
+        "type": "subSetup",
+        "title": "Smart parking",
+        "info": "Located on the city side of the model, the smart parking system utilizes IR sensors, a Raspberry Pi, a boom barrier, and Zigbee for communication, simulating automated parking management and access control.",
+        "videoDir": "folder_18",
+        "videoId": 183
+      }
+    ],
+    "videoDir": "folder_18",
+    "videoId": 21
+  },
+  {
+    "id": 19,
+    "title": "20 - Ticketing apps",
+    "info_required": "Info required",
+    "type": "setup",
+    "component": [
+      {
+        "id": 191,
+        "type": "subSetup",
+        "title": "Skyluxe",
+        "info": "Flight ticket booking web applications",
+        "videoDir": "folder_19",
+        "videoId": 193
+      },
+      {
+        "id": 192,
+        "type": "subSetup",
+        "title": "Bookair",
+        "info": "Flight ticket booking web applications",
+        "videoDir": "folder_19",
+        "videoId": 194
+      }
+    ],
+    "videoDir": "folder_19",
+    "videoId": 22
+  }
+]
